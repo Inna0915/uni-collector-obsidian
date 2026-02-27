@@ -1,0 +1,141 @@
+/* UniCollector 插件样式 */
+
+/* ── 侧边栏视图 ── */
+.uc-view-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.uc-view-header h4 {
+    margin: 0;
+    font-size: 14px;
+}
+
+.uc-view-actions {
+    display: flex;
+    gap: 4px;
+}
+
+.uc-btn-icon {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+    color: var(--text-muted);
+}
+
+.uc-btn-icon:hover {
+    background: var(--background-modifier-hover);
+    color: var(--text-normal);
+}
+
+/* ── 分组 ── */
+.uc-group {
+    padding: 4px 0;
+}
+
+.uc-group-title {
+    font-size: 12px;
+    color: var(--text-muted);
+    padding: 4px 12px;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* ── 列表项 ── */
+.uc-item {
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--background-modifier-border);
+    transition: background 0.15s;
+}
+
+.uc-item:hover {
+    background: var(--background-modifier-hover);
+}
+
+.uc-item-title {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 2px;
+}
+
+.uc-platform {
+    font-size: 10px;
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-weight: 600;
+    white-space: nowrap;
+    color: var(--text-on-accent);
+}
+
+.uc-platform-bilibili {
+    background: #00a1d6;
+}
+
+.uc-platform-douyin {
+    background: #161823;
+}
+
+.uc-platform-zhihu {
+    background: #0066ff;
+}
+
+.uc-platform-generic {
+    background: var(--text-muted);
+}
+
+.uc-platform-weixin {
+    background: #07c160;
+}
+
+.uc-platform-xiaohongshu {
+    background: #ff2442;
+}
+
+.uc-platform-twitter {
+    background: #1da1f2;
+}
+
+.uc-title-text {
+    font-size: 13px;
+    font-weight: 500;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.uc-item-desc {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin: 2px 0;
+    line-height: 1.4;
+}
+
+.uc-item-meta {
+    display: flex;
+    gap: 8px;
+    font-size: 10px;
+    color: var(--text-faint);
+    margin-top: 2px;
+}
+
+/* ── 状态 ── */
+.uc-empty {
+    text-align: center;
+    color: var(--text-muted);
+    padding: 24px 12px;
+    font-size: 13px;
+}
+
+.uc-error {
+    text-align: center;
+    color: var(--text-error);
+    padding: 16px 12px;
+    font-size: 12px;
+}

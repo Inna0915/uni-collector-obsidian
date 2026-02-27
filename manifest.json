@@ -1,0 +1,10 @@
+{
+    "id": "uni-collector",
+    "name": "UniCollector",
+    "version": "0.1.0",
+    "minAppVersion": "1.0.0",
+    "description": "跨平台内容统一采集同步插件 — 从云端 API 拉取采集数据并生成 Markdown 归档",
+    "author": "Inna0915",
+    "authorUrl": "https://github.com/Inna0915",
+    "isDesktopOnly": false
+}
